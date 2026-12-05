@@ -1,0 +1,14 @@
+class IPLTicketRunner{
+	public static void main(String[] lih){
+		IPLTicket.seats("chethan");
+		IPLTicket.seats("mohan");
+		IPLTicket.seats("ankit");
+		IPLTicket.seats("chiru");
+		IPLTicket.seats("dilip");
+		IPLTicket.seats("sachin");
+		IPLTicket.seats("lovkush");
+		IPLTicket.seats("yadav");
+		
+		IPLTicket.nameOfGuys();
+	}
+}
