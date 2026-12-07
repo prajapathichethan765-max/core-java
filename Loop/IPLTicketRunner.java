@@ -10,5 +10,9 @@ class IPLTicketRunner{
 		IPLTicket.seats("yadav");
 		
 		IPLTicket.nameOfGuys();
+		
+		IPLTicket.updateNames(1 , "chethan prajapathi");
+				IPLTicket.nameOfGuys();
+
 	}
 }
