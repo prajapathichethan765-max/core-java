@@ -9,5 +9,16 @@ class TestMatchTicketRunner{
 		TestMatchTicket.seatsReserved("mahender shing dhoni");
 		TestMatchTicket.seat();
 		
+		
+		TestMatchTicket.updateNames(0 , "golu");
+				TestMatchTicket.updateNames(1 , "lipu");
+				TestMatchTicket.updateNames(2 , "jagan");
+				TestMatchTicket.updateNames(3 , "alexa");
+				TestMatchTicket.updateNames(4 , "uday");
+				TestMatchTicket.updateNames(5 , "chandan");
+				TestMatchTicket.updateNames(6 , "gagana");
+				TestMatchTicket.updateNames(7 , "harshita");
+						TestMatchTicket.seat();
+	
 	}
 }
