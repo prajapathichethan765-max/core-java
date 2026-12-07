@@ -14,8 +14,24 @@ static String[] seats = new String[10];
 	}
 	static void seat(){
 		for(int i=0 ; i<count ; i++){
-		System.out.println(seats[i]);
+			int a = i+1;
+			
+		System.out.println("seat number is="+ a +  " " +  seats[i]);
 		}
+	}
+	
+	static void updateName(int seatNo , String newName){
+		System.out.println("----------before updateing------------");
+		if(seatNo>=0 && seatNo<=10){
+			
+			int index = 0;
+			seats[index] = newName;
+			System.out.println(newName);
+			
+			
+			index++;
+		}
+		System.out.println("---------after updateing---------");
 	}
 }
 	
