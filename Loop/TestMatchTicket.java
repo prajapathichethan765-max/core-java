@@ -14,9 +14,20 @@ class TestMatchTicket{
 	}
 	static void seat(){
 		for(int i=0 ; i<count ; i++){
-			System.out.println(seats[i]);
+			int a = i+1;
+			
+			System.out.println("seat no is="+a + " " + seats[i]);
 		}
-		
+	}
+		static void updateNames(int seatNO , String newName){
+			if(seatNO>=0 && seatNO<=16){
+				System.out.println("-----before updateing-------");
+				seats[count] = newName;
+				System.out.println(newName);
+				count++;
+			}
+							System.out.println("-----after updateing-------");
+
 		
 	}
 }
