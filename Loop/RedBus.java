@@ -14,11 +14,26 @@ class RedBus{
   static void book(){
   
   for(int i=0 ; i<count ; i++){
-	  System.out.println(seats[i]);
+	  int a = i+1;
+	  
+	  System.out.println("seat number is="+a  + "----------" +seats[i]);
   
   }
   }
+  static void updateName(int seatNo , String newName){
+	  	  System.out.println("-------------------before uppdating-----------");
+
+	  if(seatNo!=0 && seatNo<=20){
+		  int a = seatNo-1;
+		  seats[a]=newName;
+	  }
+	  System.out.println("-------------------after uppdating-----------------");
+  }
 }
- 
+	  
+  
+  
+  
+
 
   
