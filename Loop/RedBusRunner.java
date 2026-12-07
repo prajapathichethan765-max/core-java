@@ -16,6 +16,10 @@ class RedBusRunner{
 		RedBus.seatsReaseve("darshan");
 		
 		RedBus.book();
+		
+		RedBus.updateName(1 , "prajapathi");
+				RedBus.book();
+
 	}
 }
 
