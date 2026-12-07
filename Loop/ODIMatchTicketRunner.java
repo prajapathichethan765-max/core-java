@@ -1,14 +1,30 @@
 class ODIMatchTicketRunner{
 	public static void main(String[] kshd){
 		ODIMatchTicket.seatsReserved("chethan");
-		ODIMatchTicket.seatsReserved("mohan");
-		ODIMatchTicket.seatsReserved("ankit");
-		ODIMatchTicket.seatsReserved("yadav");
-		ODIMatchTicket.seatsReserved("tharun");
-		ODIMatchTicket.seatsReserved("tharun.R");
-		ODIMatchTicket.seatsReserved("varn");
-		ODIMatchTicket.seatsReserved("dilep");
-		
 		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("mohan");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("ankit");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("yadav");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("tharun");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("tharun.R");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("varn");
+		ODIMatchTicket.seat();
+		ODIMatchTicket.seatsReserved("dilep");
+		ODIMatchTicket.seat();
+		
+		ODIMatchTicket.updateName( 0 , "chethan prajapathi");
+		ODIMatchTicket.updateName( 1 , "mohan readdy");
+		ODIMatchTicket.updateName( 2 , "ankit yadav");
+		ODIMatchTicket.updateName( 3 , "yaduvanshi");
+		ODIMatchTicket.updateName( 4 , "tharun kumar");
+		ODIMatchTicket.updateName( 5 , "tharun.r rajau");
+		ODIMatchTicket.updateName( 6 , "varun kumar");
+		ODIMatchTicket.seat();
+		
 	}
 }
