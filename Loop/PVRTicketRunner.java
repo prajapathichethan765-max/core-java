@@ -18,5 +18,14 @@ class PVRTicketRunner{
 		PVRTicket.seatsReserved("DGR");
 		
 		PVRTicket.seat();
+		
+		PVRTicket.updateNames(1 , "ravi");
+		PVRTicket.updateNames(2, "kalu");
+		PVRTicket.updateNames(3 , "bona");
+		PVRTicket.updateNames(4 , "boni");
+		PVRTicket.updateNames(5 , "sakshi");
+		PVRTicket.updateNames(6 , "rodra");
+		PVRTicket.updateNames(7 , "ravan");
+			PVRTicket.seat();
 	}
 }
