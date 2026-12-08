@@ -1,4 +1,3 @@
-
 class MovieTheatre {
     static String[] tickets = {"A1","A2","A3","A4","A5","A6","A7","A8","A9","A10"};
     static int count = 0;
@@ -19,14 +18,14 @@ class MovieTheatre {
             System.out.println(tickets[i]);
         }
     }
+	static void updateName(int seatNo , String newName){
+		if(seatNo!=0 && seatNo<=10){
+			int index = seatNo-1;
+			tickets[index] = newName;
+			index++;
+			System.out.println(newName);
+			System.out.println("-------after updateing---------");
+		}
+	}
 }
 
-
-    public static void main(String[] args) {
-        MovieTheatre.ticketReserved("Chethan");
-        MovieTheatre.ticketReserved("Sanjana");
-        MovieTheatre.ticketReserved("Sachin");
-        MovieTheatre.ticketReserved("Mira");
-        MovieTheatre.showTickets();
-    }
-}
