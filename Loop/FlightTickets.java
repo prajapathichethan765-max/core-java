@@ -15,7 +15,19 @@ class FlightTickets{
 		}
 		static void seat(){
 			for(int i=0; i<count; i++){
-			System.out.println(seats[i]);
+				int a =i+1;
+				
+			System.out.println("seat number is ="+ a + " " + seats[i]);
+		}
+	}
+	static void updateName(int seatNum , String newName){
+		if(seatNum!=0 && seatNum<=15){
+			System.out.println("-----------before updateing");
+			int index = seatNum-1;
+			seats[index] = newName;
+			index++;
+			System.out.println(newName);
+			System.out.println("----------after updateing ----------");
 		}
 	}
 }
