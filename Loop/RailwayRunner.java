@@ -5,5 +5,9 @@ class RailwayRunner {
         RailwayStation.reserveTicket("Naveen");
         RailwayStation.reserveTicket("Divya");
         RailwayStation.showTickets();
+		RailwayStation.updateName(1 , "mukesh");
+		RailwayStation.updateName(2, "chodry");
+		RailwayStation.updateName(3 , "chohan");
+		RailwayStation.updateName(4 , "kumar");
     }
 }
