@@ -32,16 +32,14 @@ class TrainBookingRunner{
 		
 		TrainBooking.seat();
 		
-				TrainBooking.updateNames(0 , "golu");
-				TrainBooking.updateNames(1 , "lipu");
-				TrainBooking.updateNames(2 , "jagan");
-				TrainBooking.updateNames(3 , "alexa");
-				TrainBooking.updateNames(4 , "uday");
-				TrainBooking.updateNames(5 , "chandan");
-				TrainBooking.updateNames(6 , "gagana");
-				TrainBooking.updateNames(7 , "harshita");
-	
-		
+				TrainBooking.updateName(1 , "raju");
+				TrainBooking.updateName(2 , "kaju");
+				TrainBooking.updateName(3 , "ladu");
+				TrainBooking.updateName(4 , "mohan");
+				TrainBooking.updateName(5 , "jagmohan");
+				TrainBooking.updateName(6 , "harimjura");
+				TrainBooking.updateName(7 , "hari");
+			TrainBooking.seat();
 		
 	}
 }
