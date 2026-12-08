@@ -15,7 +15,20 @@ System.out.println("seats are full");
 	}
 static void seat(){
 for(int i=0 ; i<count ; i++){
-System.out.println(seats[i]);
+	int a = i+1;
+System.out.println("seat number is = "+ a +  " "  +seats[i]);
 }
 }
+static void updateNames(int seatNum , String newName){
+	System.out.println("-------------before updateing --------------");
+	if(seatNum!=0 && seatNum<=15){
+		int index = seatNum-1;
+		seats[index] = newName;
+				System.out.println(newName);
+
+		index++;
+		System.out.println("---------------after updateing----------");
+	}
+}
+
 }	
