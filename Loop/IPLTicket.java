@@ -17,7 +17,7 @@ class IPLTicket{
 			}
 		}
 		static void nameOfGuys(){
-		for(int i=0; i<count; i++){
+		for(int i=0; i<15; i++){
 			int a = i+1;
 			
 			System.out.println("seat number is="+ a + "  " +iplSeats[i]);
@@ -29,12 +29,19 @@ class IPLTicket{
 			if(seatNo!=0 && seatNo<=15){
 				int index = seatNo-1;
 				iplSeats[index]=newName;
-				index++;
+				
 			}
 			System.out.println("---------after updating--------");
 				
 		}
+		static void deleteName(int seatNo){
+			if(seatNo!=0 && seatNo<=15 && seatNo<count && iplSeats[seatNo - 1] != null   ){
 			
-			
-			
+			iplSeats[seatNo-1] = null;
+			System.out.println("seat is deleted");
+			}
+			else{
+			System.out.println(" seat not found");
+		}
+		}		
 }
