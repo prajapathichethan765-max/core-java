@@ -26,5 +26,8 @@ class ODIMatchTicketRunner{
 		ODIMatchTicket.updateName( 6 , "varun kumar");
 		ODIMatchTicket.seat();
 		
+		ODIMatchTicket.deleteName(4);
+		ODIMatchTicket.seat();
+
 	}
 }
