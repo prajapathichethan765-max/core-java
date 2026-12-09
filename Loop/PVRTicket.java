@@ -31,4 +31,15 @@ static void updateNames(int seatNum , String newName){
 	}
 }
 
-}	
+static void deleteName(int seatNum){
+	if( seatNum!=0 && seatNum<=15 && seatNum<count && seats[seatNum-1] !=null){
+		
+		seats[seatNum-1] = null;
+		System.out.println("seat is deleted");
+	}
+	else{
+		System.out.println("seat not found");
+	}
+}
+
+}
