@@ -8,17 +8,24 @@ class RedBusRunner{
 		RedBus.seatsReaseve("yadav");
 		RedBus.seatsReaseve("dilep");
 		RedBus.seatsReaseve("chiru");
-		RedBus.seatsReaseve("tharun");
+		/*RedBus.seatsReaseve("thar");
 		RedBus.seatsReaseve("satvik");
 		RedBus.seatsReaseve("risi");
 		RedBus.seatsReaseve("lovkush");
 		RedBus.seatsReaseve("sachin");
-		RedBus.seatsReaseve("darshan");
+		RedBus.seatsReaseve("darshan");*/
 		
 		RedBus.book();
 		
 		RedBus.updateName(1 , "prajapathi");
 				RedBus.book();
+				
+				RedBus.deleteSeat( 1 );
+				RedBus.book();
+				RedBus.selectSeat(1 , "sujal");
+								RedBus.book();
+
+				
 
 	}
 }
