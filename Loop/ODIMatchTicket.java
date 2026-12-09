@@ -27,11 +27,20 @@ static String[] seats = new String[10];
 			int index = 0;
 			seats[index] = newName;
 			System.out.println(newName);
-			
-			
 			index++;
+			System.out.println("---------after updateing---------");
 		}
-		System.out.println("---------after updateing---------");
+		
+	}
+	
+	static void deleteName(int seatNo){
+		if(seatNo!=0 && seatNo<=10 && seatNo<count && seats[seatNo - 1] != null){
+			seats[seatNo-1] = null;
+			System.out.println("seatNo number is deleted");
+		}
+		else{
+			System.out.println("seat not found");
+		}
 	}
 }
 	
