@@ -25,11 +25,21 @@ class TestMatchTicket{
 				seats[count] = newName;
 				System.out.println(newName);
 				count++;
+				System.out.println("-----after updateing-------");
 			}
-							System.out.println("-----after updateing-------");
-
+		}
 		
-	}
+		static void deleteName(int seatNO){
+			if(seatNO !=0 && seatNO <=16 && seatNO<count && seats[seatNO-1] !=null){
+				
+				seats[seatNO-1] = null;
+				System.out.println("seat has been deleted");
+				
+			}
+			else{
+			System.out.println("seat not found");
+			}
+		}
 }
 
 	
