@@ -27,5 +27,9 @@ class PVRTicketRunner{
 		PVRTicket.updateNames(6 , "rodra");
 		PVRTicket.updateNames(7 , "ravan");
 			PVRTicket.seat();
+			
+			PVRTicket.deleteName(5);
+						PVRTicket.seat();
+
 	}
 }
