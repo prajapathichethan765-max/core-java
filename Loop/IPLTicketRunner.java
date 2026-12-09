@@ -12,7 +12,10 @@ class IPLTicketRunner{
 		IPLTicket.nameOfGuys();
 		
 		IPLTicket.updateNames(1 , "chethan prajapathi");
-				IPLTicket.nameOfGuys();
+		IPLTicket.nameOfGuys();
+		
+		IPLTicket.deleteName(3);
+		IPLTicket.nameOfGuys();
 
 	}
 }
