@@ -18,7 +18,11 @@ class TestMatchTicketRunner{
 				TestMatchTicket.updateNames(5 , "chandan");
 				TestMatchTicket.updateNames(6 , "gagana");
 				TestMatchTicket.updateNames(7 , "harshita");
-						TestMatchTicket.seat();
+				TestMatchTicket.seat();
+				
+				TestMatchTicket.deleteName(3);
+				TestMatchTicket.seat();
+
 	
 	}
 }
