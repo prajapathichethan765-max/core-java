@@ -43,5 +43,15 @@ class IPLTicket{
 			else{
 			System.out.println(" seat not found");
 		}
-		}		
+		}
+static void selectSeat(int seatNo , String name){
+//if(seatNo!=0 && seatNo<=15 && seatNo>count){
+if(iplSeats[seatNo-1]==null){
+iplSeats[seatNo-1] = name;
+System.out.println("seat booked");
+}
+else{
+System.out.println("seats are full");		
+}
+}
 }
