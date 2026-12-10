@@ -19,6 +19,15 @@ class CricketStadium {
             System.out.println(tickets[i]);
         }
     }
+	static void updateName(int seatNum , String newName){
+		if(seatNum!=0 && seatNum<=10){
+			int index = seatNum-1;
+			tickets[index] = newName;
+			System.out.println(newName);
+			System.out.println("---------after updateing------");
+		}
+	}
+	
 }
 
 
