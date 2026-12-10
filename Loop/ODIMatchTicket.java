@@ -1,5 +1,5 @@
 class ODIMatchTicket{
-static String[] seats = new String[10];
+static String[] seats = new String[16];
 	static int count = 0;
 	
 	static void seatsReserved(String name){
@@ -13,7 +13,7 @@ static String[] seats = new String[10];
 		}
 	}
 	static void seat(){
-		for(int i=0 ; i<count ; i++){
+		for(int i=0 ; i<16 ; i++){
 			int a = i+1;
 			
 		System.out.println("seat number is="+ a +  " " +  seats[i]);
@@ -40,6 +40,16 @@ static String[] seats = new String[10];
 		}
 		else{
 			System.out.println("seat not found");
+		}
+	}
+	static void selectSeat(int seatNo , String name){
+		if(seatNo!=0 && seatNo<15 && seatNo>count && seats[seatNo-1] == null){
+		
+		seats[seatNo-1] = name;
+		System.out.println("seat is booked");
+		}
+		else{
+			System.out.println("seat is alredy booked");
 		}
 	}
 }
