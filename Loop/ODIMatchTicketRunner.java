@@ -28,6 +28,8 @@ class ODIMatchTicketRunner{
 		
 		ODIMatchTicket.deleteName(4);
 		ODIMatchTicket.seat();
+		ODIMatchTicket.selectSeat(11 , "gopal");
+		ODIMatchTicket.seat();
 
 	}
 }
