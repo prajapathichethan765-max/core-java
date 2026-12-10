@@ -40,6 +40,17 @@ class TestMatchTicket{
 			System.out.println("seat not found");
 			}
 		}
+		
+		static void selectSeat(int seatNO ,  String name){
+			if(seats[seatNO-1] == null){
+			
+			seats[seatNO-1] = name;
+			System.out.println("seat is booked");
+		}
+		else{
+			System.out.println("seat is all ready booked");
+		}
+}
 }
 
 	
