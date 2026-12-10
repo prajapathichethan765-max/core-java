@@ -22,6 +22,9 @@ class TestMatchTicketRunner{
 				
 				TestMatchTicket.deleteName(3);
 				TestMatchTicket.seat();
+				TestMatchTicket.selectSeat(3 , "virat");
+								TestMatchTicket.seat();
+
 
 	
 	}
