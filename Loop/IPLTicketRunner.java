@@ -16,6 +16,11 @@ class IPLTicketRunner{
 		
 		IPLTicket.deleteName(3);
 		IPLTicket.nameOfGuys();
+		
+		IPLTicket.selectSeat(1 , "ambuja");
+				IPLTicket.nameOfGuys();
+
+		
 
 	}
 }
