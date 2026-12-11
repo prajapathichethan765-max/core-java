@@ -2,7 +2,7 @@ class RedBus{
   static String[] seats = new String[20];
   static int count = 0;
   
-  static void seatsReaseve(String name){
+  static void seatsReaseve(String name){// 7 8
   
   if(count<20){ // create
 	  seats[count] = name;
@@ -49,6 +49,8 @@ class RedBus{
   
   static void selectSeat(int seatNo , String newName){  // selecting seat by own
 	  if(seatNo>count && seatNo<=20 && seatNo!=0 && seats[seatNo-1]== null){
+		  
+		  
 	  
 	  seats[seatNo - 1] = newName;  
 	  System.out.println("seat has booked");
@@ -57,6 +59,21 @@ class RedBus{
 		  System.out.println("seat is already booked");
 	  }
   }
+  
+  static void shiftThenDelete(int seatNo){//2
+	  
+  int index = seatNo-1; // 1  2
+  
+  if(seatNo > 0 && seatNo <= count-1 && seats[seatNo] != null){
+  
+  for(int i = index ; i <= count-1 ; i++) {
+	  
+	  seats[i] = seats[i + 1];// relisi
+  
+  }
+  seats[count-1] = null;
+  }
+}
 }
   
 
