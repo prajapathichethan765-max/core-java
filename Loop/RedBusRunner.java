@@ -17,16 +17,18 @@ class RedBusRunner{
 		
 		RedBus.book();
 		
-		RedBus.updateName(1 , "prajapathi");
+		/*RedBus.updateName(1 , "prajapathi");
 				RedBus.book();
 				
 				RedBus.deleteSeat( 1 );
 				RedBus.book();
 				RedBus.selectSeat(1 , "sujal");
-								RedBus.book();
+								RedBus.book();*/
+								
 
-				
-
+				RedBus.shiftThenDelete(2); //cout = 8   index = 6
+ 
+ RedBus.book();
 	}
 }
 
