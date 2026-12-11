@@ -23,7 +23,11 @@ class FlightTicketsRunner{
 		FlightTickets.updateName(5 , "karun");
 		FlightTickets.updateName(6 , "arjun");
 		FlightTickets.updateName(7 , "nakul");
-					FlightTickets.seat();
+		FlightTickets.seat();
+		
+		FlightTickets.shiftThenDelet(3);
+		FlightTickets.seat();
+
 
 	}
 }
