@@ -30,4 +30,16 @@ class FlightTickets{
 			System.out.println("----------after updateing ----------");
 		}
 	}
+	static void shiftThenDelet(int seatNum){
+		
+	int a = seatNum-1;
+	if(seatNum>0 && seatNum<=count-1 && seats[seatNum-1]!=null){
+	
+	for(int i = 1 ; i<=count-1 ; i++){
+		seats[i] = seats[i+1];
+		
+	}
+	seats[count-1]= null;
+	}
+	}
 }
