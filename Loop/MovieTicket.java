@@ -6,7 +6,7 @@ class MovieTicket {
     static void reserve(String name) {
         if (count < 20) {
             seats[count] = name;
-            System.out.println("Ticket reserved: " + name);
+            System.out.println("Tickett reserved: " + name);
             count++;
         }
     }
