@@ -2,7 +2,7 @@ class MovieTicketRunner {
     public static void main(String[] args) {
         MovieTicket.reserve("Chethan");
         MovieTicket.reserve("Mohan");
-        MovieTicket.reserve("Kiran");
+        MovieTicket.reserve("Kirran");
 
         MovieTicket.display();
 
