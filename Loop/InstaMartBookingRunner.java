@@ -5,7 +5,7 @@ class InstaMartBookingRunner{
 		InstaMartBooking.Iteams("juise");
 		InstaMartBooking.Iteams("fruit");
 		InstaMartBooking.Iteams("cake");
-		InstaMartBooking.Iteams("chocolate");
+		InstaMartBooking.Iteams("chhocolate");
 		InstaMartBooking.Iteams("icw-Cream");
 		InstaMartBooking.displayItems();
 		InstaMartBooking.updateItems("cup-cake" , 3);
