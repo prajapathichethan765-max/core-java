@@ -37,7 +37,7 @@ class HotelRoom {
             rooms[roomNo - 1] = name;
             System.out.println("Room selected");
         } else {
-            System.out.println("Room already booked");
+            System.out.println("Roomm already booked");
         }
     }
 
