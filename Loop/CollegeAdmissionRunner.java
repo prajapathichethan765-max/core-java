@@ -3,7 +3,7 @@ class CollegeAdmissionRunner {
     public static void main(String[] args) {
         CollegeAdmission.addStudent("Chethan");
         CollegeAdmission.addStudent("Mohan");
-        CollegeAdmission.addStudent("Kiran");
+        CollegeAdmission.addStudent("Kiiran");
 
         CollegeAdmission.display();
 
