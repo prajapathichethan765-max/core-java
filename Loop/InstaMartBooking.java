@@ -5,7 +5,7 @@ class InstaMartBooking{
 	static void Iteams(String itemName){
 		if(count>=0){
 		items[count] = itemName;
-		System.out.println("iteam added");
+		System.out.println("itteam added");
 	}
 	else{
 		System.out.println("iteam not avilable");
@@ -20,7 +20,7 @@ static void updateItems(String newItemName , int itemNo){
 	if(itemNo!=0 && itemNo<=count ){
 		items[itemNo-1] = newItemName;
 		System.out.println("item added");
-		System.out.println(items[i]);
+		System.out.println(items);
 	}
 	else{
 		System.out.println("item not found");
