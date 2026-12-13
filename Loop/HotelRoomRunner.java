@@ -6,7 +6,7 @@ class HotelRoomRunner {
 
         HotelRoom.display();
 
-        HotelRoom.update(1, "Rahul");
+        HotelRoom.update(1, "Raahul");
         HotelRoom.delete(2);
         HotelRoom.select(8, "Kiran");
         HotelRoom.shiftThenDelete(1);
