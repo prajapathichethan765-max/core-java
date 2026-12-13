@@ -6,7 +6,7 @@ class CollegeAdmission {
     static void addStudent(String name) {
         if (count < 20) {
             students[count] = name;
-            System.out.println("Admission completed: " + name);
+            System.out.println("Admission compleeted: " + name);
             count++;
         }
     }
