@@ -6,7 +6,7 @@ class Hospital {
     static void addPatient(String name) {
         if (count < 20) {
             patients[count] = name;
-            System.out.println("Patient added: " + name);
+            System.out.println("Patientt added: " + name);
             count++;
         }
     }
