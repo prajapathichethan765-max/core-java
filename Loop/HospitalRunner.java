@@ -1,6 +1,6 @@
 class HospitalRunner {
     public static void main(String[] args) {
-        Hospital.addPatient("Chethan");
+        Hospital.addPatient("Cchethan");
         Hospital.addPatient("Mohan");
         Hospital.addPatient("Sachin");
 
