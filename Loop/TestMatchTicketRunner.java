@@ -3,7 +3,7 @@ class TestMatchTicketRunner{
 		TestMatchTicket.seatsReserved("mafiya");
 		TestMatchTicket.seatsReserved("amershpuri");
 		TestMatchTicket.seatsReserved("anli");
-		TestMatchTicket.seatsReserved("dhoni");
+		TestMatchTicket.seatsReserved("dhonii");
 		TestMatchTicket.seatsReserved("msd");
 		TestMatchTicket.seatsReserved("ms dhoni");
 		TestMatchTicket.seatsReserved("mahender shing dhoni");
