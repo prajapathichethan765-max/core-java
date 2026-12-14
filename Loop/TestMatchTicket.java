@@ -33,7 +33,7 @@ class TestMatchTicket{
 			if(seatNO !=0 && seatNO <=16 && seatNO<count && seats[seatNO-1] !=null){
 				
 				seats[seatNO-1] = null;
-				System.out.println("seat has been deleted");
+				System.out.println("seat hhas been deleted");
 				
 			}
 			else{
