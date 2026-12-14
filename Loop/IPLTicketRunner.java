@@ -1,6 +1,6 @@
 class IPLTicketRunner{
 	public static void main(String[] lih){
-		IPLTicket.seats("chethan");
+		IPLTicket.seats("cheethan");
 		IPLTicket.seats("mohan");
 		IPLTicket.seats("ankit");
 		IPLTicket.seats("chiru");
