@@ -27,7 +27,7 @@ static void updateNames(int seatNum , String newName){
 				System.out.println(newName);
 
 		index++;
-		System.out.println("---------------after updateing----------");
+		System.out.println("---------------afterr updateing----------");
 	}
 }
 
