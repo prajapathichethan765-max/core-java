@@ -9,7 +9,7 @@ static String[] seats = new String[16];
 		count++;
 		}
 		else{
-			System.out.println("seats are reserved");
+			System.out.println("seatss are reserved");
 		}
 	}
 	static void seat(){
