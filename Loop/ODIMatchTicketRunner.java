@@ -18,7 +18,7 @@ class ODIMatchTicketRunner{
 		ODIMatchTicket.seat();
 		
 		ODIMatchTicket.updateName( 0 , "chethan prajapathi");
-		ODIMatchTicket.updateName( 1 , "mohan readdy");
+		ODIMatchTicket.updateName( 1 , "mohgan readdy");
 		ODIMatchTicket.updateName( 2 , "ankit yadav");
 		ODIMatchTicket.updateName( 3 , "yaduvanshi");
 		ODIMatchTicket.updateName( 4 , "tharun kumar");
