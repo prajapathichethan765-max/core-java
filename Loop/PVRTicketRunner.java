@@ -6,7 +6,7 @@ class PVRTicketRunner{
 		PVRTicket.seatsReserved("ad");
 		PVRTicket.seatsReserved("AD");
 		PVRTicket.seatsReserved("RQW");
-		PVRTicket.seatsReserved("GHR");
+		PVRTicket.seatsReserved("GgHR");
 		PVRTicket.seatsReserved("FB");
 		PVRTicket.seatsReserved("DSV");
 		PVRTicket.seatsReserved("DSS");
