@@ -32,7 +32,7 @@ class TrainBookingRunner{
 		
 		TrainBooking.seat();
 		
-				TrainBooking.updateName(1 , "raju");
+				TrainBooking.updateName(1 , "raaju");
 				TrainBooking.updateName(2 , "kaju");
 				TrainBooking.updateName(3 , "ladu");
 				TrainBooking.updateName(4 , "mohan");
