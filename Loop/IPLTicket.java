@@ -31,7 +31,7 @@ class IPLTicket{
 				iplSeats[index]=newName;
 				
 			}
-			System.out.println("---------after updating--------");
+			System.out.println("---------afterr updating--------");
 				
 		}
 		static void deleteName(int seatNo){
@@ -54,4 +54,5 @@ else{
 System.out.println("seats are full");		
 }
 }
+
 }
