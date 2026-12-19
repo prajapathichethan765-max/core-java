@@ -12,7 +12,7 @@ class MatchBoxx{
 		
 	}
 	MatchBoxx(int noOfSticks){
-		System.out.println("no of sticks in a box =" + noOfSticks);
+		System.out.println("noo of sticks in a box =" + noOfSticks);
 		
 	}
 	MatchBoxx(boolean isDengerous){

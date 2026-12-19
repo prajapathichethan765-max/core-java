@@ -12,7 +12,7 @@ class SuitCase{
 		
 	}
 	SuitCase(int capacity){
-		System.out.println("capacity of suitcase ="+capacity + "KG");
+		System.out.println("capacitty of suitcase ="+capacity + "KG");
 	}
 	SuitCase(String color , int price){
 		

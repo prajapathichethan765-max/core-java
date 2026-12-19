@@ -7,7 +7,7 @@ class Coconut{
 		
 	}
 	Coconut(float weightOfCoconut){
-		System.out.println("weight Of Coconut ="+weightOfCoconut);
+		System.out.println("weight of Coconut ="+weightOfCoconut);
 	}
 	Coconut(String colorOfCoconut){
 		System.out.println("color Of Coconut ="+colorOfCoconut);
