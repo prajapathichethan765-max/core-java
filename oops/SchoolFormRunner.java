@@ -10,7 +10,7 @@ class SchoolFormRunner{
 		System.out.println(objectOne.isPassedOut);
 		System.out.println(objectOne.age);
 		System.out.println(objectOne.persentageOfLateYear);
-		System.out.println(objectOne.marksOfLateYear);
+		System.out.println(objectOne.marksOfLateYear);//f
 		
 		SchoolForm objectTwo = new SchoolForm();
 		System.out.println(SchoolForm.schoolName);
