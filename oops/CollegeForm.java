@@ -12,7 +12,7 @@ class CollegeForm{
 	double sjpa;
 	
 	CollegeForm(){
-		System.out.println("college constutor");
+		System.out.println("collegee constutor");
 	}
 	
 	
