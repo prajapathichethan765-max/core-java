@@ -13,7 +13,7 @@ class SchoolForm{
 	double marksOfLateYear;
 	
 	SchoolForm(){
-		System.out.println("school form construtor");
+		System.out.println("school form, construtor");
 	}
 }
 	
