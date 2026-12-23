@@ -11,7 +11,7 @@ class GasBill{
 	String customerName;
 	
 	GasBill(){
-		System.out.println("gas bill construtor");
+		System.out.println("Gas bill construtor");
 	}
 	
 }
