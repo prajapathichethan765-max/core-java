@@ -9,7 +9,7 @@ class CurrentBill{
 	short penalty;
 	
 	CurrentBill(){
-		System.out.println("Current Bill consturtor");
+		System.out.println("Current Billl consturtor");
 	}
 	
 }
