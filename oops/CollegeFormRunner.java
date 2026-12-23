@@ -21,7 +21,7 @@ class CollegeFormRunner{
 		System.out.println(objectTwo.phoneNumber);
 		System.out.println(objectTwo.isPassedOut);
 		System.out.println(objectTwo.age);
-		System.out.println(objectTwo.cjpa);
+		System.out.println(objectTwo.cjpa);//ty
 		System.out.println(objectTwo.sjpa);
 		
 		  CollegeForm objectThree = new CollegeForm();
