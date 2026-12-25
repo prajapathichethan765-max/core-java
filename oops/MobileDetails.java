@@ -16,4 +16,3 @@ class MobileDetails {
     }
 }
 
-c
