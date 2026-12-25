@@ -1,11 +1,13 @@
 class MallBillRunner{
 	public static void main(String[] ug){
 	MallBill	billOne = new MallBill();
+	
 	System.out.println(MallBill.mallName);
 	System.out.println(MallBill.mallAddress);
-	System.out.println(billOne.clothBrand);
-	System.out.println(billOne.clothPrice);
-	System.out.println(billOne.gst);
+	System.out.println(billOne.clothBrand = "zara");
+	System.out.println(billOne.clothPrice = 10000);
+	System.out.println(billOne.gst = 9.8f);
+	billOne.totalBill = 4000.34d;
 	System.out.println(billOne.totalBill);
 	System.out.println(billOne.juiseName);
 	System.out.println(billOne.juisePrice);
