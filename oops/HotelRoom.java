@@ -1,6 +1,6 @@
 class HotelRoom {
     static String hotelName = "TAJ HOTEL";
-    static String city = "MYSORE";
+    static String city = "karnataka";
 
     String customerName;
     byte roomNumber;
