@@ -1,6 +1,6 @@
 class MovieTicket {
     static String theatreName = "PVR CINEMAS";
-    static String location = "BANGALORE";
+    static String location = "jaipur";
 
     String movieName;
     byte seatNumber;
