@@ -1,6 +1,6 @@
 class CarDetails {
     static String companyName = "TOYOTA";
-    static String country = "JAPAN";
+    static String country = "KORIYA";
 
     String carModel;
     byte numberOfSeats;
