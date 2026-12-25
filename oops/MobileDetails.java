@@ -1,6 +1,6 @@
 class MobileDetails {
     static String companyName = "SAMSUNG";
-    static String country = "KOREA";
+    static String country = "usa";
 
     String modelName;
     byte cameraCount;
