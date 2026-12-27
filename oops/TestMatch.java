@@ -1,5 +1,5 @@
 class TestMatch{
-	static String leagueName = "BGT";
+	static String leagueName = "BGTs";
 	String teamName;
 	String captainName;
 	int matchsPlayed;
