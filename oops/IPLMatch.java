@@ -1,5 +1,5 @@
 class IPLMatch{
-	static String leagueName = "TATA IPL" ;
+	static String leagueName = "TATA IPL league" ;
 	String nameOfTeam ;
 	String captainName ;
 	String jersyColor ;
