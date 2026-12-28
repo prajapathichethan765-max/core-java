@@ -3,7 +3,7 @@ class IPLMatchRunner{
 		IPLMatch teamOne = new IPLMatch();
 		System.out.println(IPLMatch.leagueName );
 		System.out.println(teamOne.nameOfTeam = "CSK" );
-		System.out.println(teamOne.captainName = "MS DHONI");
+		System.out.println(teamOne.captainName = "MSD");
 		System.out.println(teamOne.jersyColor = "yellow");
 		System.out.println(teamOne.trophiesWon = 7);
 		System.out.println(teamOne.finlasPlayed = 11);
