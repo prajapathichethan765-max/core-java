@@ -7,9 +7,9 @@ class Mouse{
 	boolean isDualModemouse;
 	boolean isCertified;
 	
-	Mouse( String a , int b , boolean c, boolean d , boolean e , boolean f , boolean g){
+	Mouse( String a , int v , boolean c, boolean d , boolean e , boolean f , boolean g){
 		brand = a ;
-		price = b;
+		price = v;
 		doLightBlinks = c;
 		isBlutoothConncted = d;
 		isChargeable = e;
