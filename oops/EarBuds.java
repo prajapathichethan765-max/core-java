@@ -5,6 +5,8 @@ class EarBuds{
 	boolean isChargerable;
 	char soundQuality;
 	int duration;
+	int weight;
+	
 	
 	EarBuds(String a , int b , String c, boolean d , char e , int f){
 		brand = a;
