@@ -1,7 +1,7 @@
 class PowerBankRunner {
     public static void main(String[] args) {
 
-        PowerBank p1 = new PowerBank("MI", 1500, 'A', true, 20000, 350.5f, 2);
+        PowerBank p1 = new PowerBank("Mi", 1500, 'A', true, 20000, 350.5f, 2);
         PowerBank p2 = new PowerBank("Boat", 1200, 'B', false, 10000, 250.5f, 2);
         PowerBank p3 = new PowerBank("Samsung", 2000, 'A', true, 30000, 400.5f, 3);
         PowerBank p4 = new PowerBank("Realme", 1800, 'C', true, 20000, 320.5f, 2);
