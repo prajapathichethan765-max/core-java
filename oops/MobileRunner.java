@@ -1,6 +1,6 @@
 class MobileRunner {
     public static void main(String[] args) {
-        Mobile m1 = new Mobile("Samsung", 25000, 'A', true, 5000, 180.5f, 2);
+        Mobile m1 = new Mobile("motorala", 25000, 'A', true, 5000, 180.5f, 2);
         Mobile m2 = new Mobile("Apple", 80000, 'A', false, 4000, 170.2f, 1);
         Mobile m3 = new Mobile("Redmi", 15000, 'B', true, 6000, 190.4f, 2);
         Mobile m4 = new Mobile("Oppo", 20000, 'B', true, 5000, 185.5f, 2);
