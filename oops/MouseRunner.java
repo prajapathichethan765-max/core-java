@@ -1,6 +1,6 @@
 class MouseRunner{
 	public static void main(String[] ug){
-		Mouse mouseOne = new Mouse("CRAFT" , 1200 , true , true , true , true , true);
+		Mouse mouseOne = new Mouse("CRAFTs" , 1200 , true , true , true , true , true);
 		System.out.println(mouseOne.brand);
 		System.out.println(mouseOne.price);
 		System.out.println(mouseOne.doLightBlinks);
