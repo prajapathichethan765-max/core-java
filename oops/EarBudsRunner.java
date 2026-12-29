@@ -1,6 +1,6 @@
 class EarBudsRunner{
 	public static void main(String[] uy){
-	EarBuds	 earbudOne = new EarBuds( "redmi" , 2 , "black" , true , 'A' , 2);
+	EarBuds	 earbudOne = new EarBuds( "redmi" , 2 , "green" , true , 'A' , 2);
 	System.out.println(earbudOne.brand);
 	System.out.println(earbudOne.noOfBuds);
 	System.out.println(earbudOne.color);
