@@ -1,5 +1,5 @@
 class Mobile {
-    static String productName = "MOBILE";
+    static String productName = "MOBILE Phone";
 
     String brand;
     int price;
