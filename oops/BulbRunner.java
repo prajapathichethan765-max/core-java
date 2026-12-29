@@ -1,6 +1,6 @@
 class BulbRunner{
 	public static void main(String[] u){
-		Bulb bulb  = new Bulb("hangable" , 20 , 'm' , true , true , false);
+		Bulb bulb  = new Bulb("tube Light" , 20 , 'm' , true , true , false);
 		System.out.price(bulb.typeOfBlud);
 		System.out.price(bulb.price);
 		System.out.price(bulb.size);
