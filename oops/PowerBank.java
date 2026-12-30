@@ -9,8 +9,8 @@ class PowerBank {
     float weight;
     int noOfPorts;
 
-    PowerBank(String a, int b, char c, boolean d, int e, float f, int g) {
-        brand = a;
+    PowerBank(String p, int b, char c, boolean d, int e, float f, int g) {
+        brand = p;
         price = b;
         grade = c;
         isFastCharging = d;
