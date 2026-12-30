@@ -1,5 +1,5 @@
 class Television {
-    static String productName = "TELEVISION";
+    static String productName = "TELEVISIONS";
 
     String brand;
     int price;
