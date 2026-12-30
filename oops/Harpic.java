@@ -1,12 +1,12 @@
 class Harpic{
 	String usedFor;
-	int price;
+	int prices;
 	String color;
 	boolean isDangerous;
 	String brand;
 	String location;
-	Harpic(String usedFor , int price , String color , boolean isDangerous , String brand , String location ){
-		System.out.println(usedFor+ " " + price + " " + color + " " + isDangerous + " " + brand + " " + location);
+	Harpic(String usedFor , int prices , String color , boolean isDangerous , String brand , String location ){
+		System.out.println(usedFor+ " " + prices + " " + color + " " + isDangerous + " " + brand + " " + location);
 		System.out.println(this.usedFor + " " + this.price + " " + this.color + " " + isDangerous + " " + brand+ " " + location);
 		this.usedFor = usedFor;
 		this.price = price;
@@ -15,8 +15,8 @@ class Harpic{
 		this.brand = brand;
 		this.location = location;
 		
-	System.out.println(usedFor+ " " + price + " " + color + " " + isDangerous + " " + brand + " " + location);
-	System.out.println(this.usedFor + " " + this.price + " " + this.color + " " + isDangerous + " " + brand+ " " + location);
+	System.out.println(usedFor+ " " + prices + " " + color + " " + isDangerous + " " + brand + " " + location);
+	System.out.println(this.usedFor + " " + this.prices + " " + this.color + " " + isDangerous + " " + brand+ " " + location);
 				
 		
 	}
