@@ -6,7 +6,7 @@ class TelevisionRunner {
         Television t4 = new Television("Mi", 25000, 'C', true, 32, 8.5f, 2);
         Television t5 = new Television("Panasonic", 35000, 'B', false, 40, 11.5f, 3);
         Television t6 = new Television("TCL", 30000, 'A', true, 50, 13.5f, 4);
-        Television t7 = new Television("OnePlus", 40000, 'A', true, 55, 14.5f, 3);
+        Television t7 = new Television("NIPEX", 40000, 'A', true, 55, 14.5f, 3);
 
         System.out.println(t1.brand + " " + t1.price + " " + t1.grade + " " + t1.isSmart + " " + t1.screenSize + " " + t1.weight + " " + t1.noOfPorts);
         System.out.println(t2.brand + " " + t2.price + " " + t2.grade + " " + t2.isSmart + " " + t2.screenSize + " " + t2.weight + " " + t2.noOfPorts);
